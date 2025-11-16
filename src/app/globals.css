@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Section padding for navbar offset */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Animation delays for mobile menu */
+.animation-delay-1000 {
+  animation-delay: 1s;
+}
+
+/* Navbar backdrop blur enhancement */
+.backdrop-blur-md {
+  backdrop-filter: blur(12px);
+}
