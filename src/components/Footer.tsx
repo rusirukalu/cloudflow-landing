@@ -1,5 +1,4 @@
 import { Button } from "./ui/button";
-import { Badge } from "./ui/badge";
 import { Mail, Phone, MapPin, Github, Linkedin, Twitter } from "lucide-react";
 
 export default function Footer() {
